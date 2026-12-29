@@ -117,6 +117,7 @@ If you read five things, read these.
 
 **Tracing and observability**
 - [Langfuse](https://github.com/langfuse/langfuse) - Open-source tracing, evals and prompt management.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare measured steps across repeated n8n missions and inspect receipts for recorded model calls.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - Open-source LLM tracing and evaluation from Arize.
 - [OpenLLMetry](https://github.com/traceloop/openllmetry) - OpenTelemetry instrumentation for LLM applications.
 
